@@ -1,0 +1,94 @@
+- generic [active] [ref=f8e1]:
+  - banner [ref=f8e2]:
+    - generic [ref=f8e4]:
+      - generic [ref=f8e5]:
+        - generic [ref=f8e6]: Free Shipping on Orders 500 EGP
+        - generic [ref=f8e12]: New Arrivals Daily
+      - generic [ref=f8e17]:
+        - link "+1 (800) 123-4567" [ref=f8e18] [cursor=pointer]:
+          - /url: tel:+18001234567
+        - link "support@freshcart.com" [ref=f8e21] [cursor=pointer]:
+          - /url: mailto:support@freshcart.com
+        - link "Sign In" [ref=f8e26] [cursor=pointer]:
+          - /url: /login
+        - link "Sign Up" [ref=f8e30] [cursor=pointer]:
+          - /url: /register
+    - generic [ref=f8e34]:
+      - link "FreshCart home" [ref=f8e35] [cursor=pointer]:
+        - /url: /
+        - img "FreshCart" [ref=f8e36]
+      - generic [ref=f8e37]:
+        - search [ref=f8e38]:
+          - generic [ref=f8e39]: Search for products, brands and more
+          - searchbox "Search for products, brands and more" [ref=f8e40]
+          - button "Search" [ref=f8e41] [cursor=pointer]
+        - navigation "Main navigation" [ref=f8e42]:
+          - link "Home" [ref=f8e43] [cursor=pointer]:
+            - /url: /
+          - link "Shop" [ref=f8e44] [cursor=pointer]:
+            - /url: /products
+          - group [ref=f8e45]:
+            - generic "Categories" [ref=f8e46] [cursor=pointer]
+          - link "Brands" [ref=f8e49] [cursor=pointer]:
+            - /url: /brands
+      - link "Support 24/7 Help" [ref=f8e54] [cursor=pointer]:
+        - /url: /support
+        - generic [ref=f8e55]: Support
+        - generic [ref=f8e56]: 24/7 Help
+      - generic [ref=f8e57]:
+        - link "Wishlist" [ref=f8e58] [cursor=pointer]:
+          - /url: /wishlist
+        - link "Shopping cart" [ref=f8e59] [cursor=pointer]:
+          - /url: /cart
+        - status "Loading" [ref=f8e63]
+  - region "Notifications alt+T"
+  - generic [ref=f8e65]:
+    - region "Reset Your Password" [ref=f8e67]:
+      - generic [ref=f8e91]:
+        - heading "Reset Your Password" [level=2] [ref=f8e92]
+        - paragraph [ref=f8e93]: Don't worry, it happens to the best of us. We'll help you get back into your account in no time.
+        - list [ref=f8e94]:
+          - listitem [ref=f8e95]:
+            - generic [ref=f8e99]: Email Verification
+          - listitem [ref=f8e100]:
+            - generic [ref=f8e105]: Secure Reset
+          - listitem [ref=f8e106]:
+            - generic [ref=f8e110]: Encrypted
+    - main [ref=f8e112]:
+      - region "Forgot Password?" [ref=f8e113]:
+        - generic [ref=f8e114]:
+          - link "FreshCart home" [ref=f8e115] [cursor=pointer]:
+            - /url: /
+            - text: FreshCart
+          - heading "Forgot Password?" [level=1] [ref=f8e116]
+          - paragraph [ref=f8e117]: No worries, we'll send you a reset code
+        - list "Password reset progress" [ref=f8e118]:
+          - listitem [ref=f8e119]:
+            - generic [ref=f8e120]: Enter email address, current step
+          - listitem [aria-hidden] [ref=f8e125]
+          - listitem [ref=f8e126]:
+            - generic [ref=f8e127]: Confirm reset code
+          - listitem [aria-hidden] [ref=f8e132]
+          - listitem [ref=f8e133]:
+            - generic [ref=f8e134]: Choose a new password
+        - generic [ref=f8e140]:
+          - group [ref=f8e141]:
+            - generic [ref=f8e142]: Email Address
+            - textbox "Email Address" [ref=f8e144]:
+              - /placeholder: Enter your email address
+          - button "Send Reset Code" [ref=f8e145] [cursor=pointer]
+        - link "Back to Sign In" [ref=f8e147] [cursor=pointer]:
+          - /url: /login
+        - generic [ref=f8e150]:
+          - text: Remember your password?
+          - link "Sign In" [ref=f8e151] [cursor=pointer]:
+            - /url: /login
+  - generic [ref=f8e156] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f8e157]
+    - generic [ref=f8e161]:
+      - button "Open issues overlay" [ref=f8e162]:
+        - generic [ref=f8e163]:
+          - generic [aria-hidden] [ref=f8e164]: "0"
+          - generic [ref=f8e165]: "1"
+        - generic [ref=f8e166]: Insight
+      - button "Collapse issues badge" [ref=f8e167]

@@ -1,0 +1,70 @@
+- generic [active] [ref=f7e1]:
+  - banner [ref=f7e2]:
+    - generic [ref=f7e4]:
+      - generic [ref=f7e5]:
+        - generic [ref=f7e6]: Free Shipping on Orders 500 EGP
+        - generic [ref=f7e12]: New Arrivals Daily
+      - generic [ref=f7e17]:
+        - link "+1 (800) 123-4567" [ref=f7e18] [cursor=pointer]:
+          - /url: tel:+18001234567
+        - link "support@freshcart.com" [ref=f7e21] [cursor=pointer]:
+          - /url: mailto:support@freshcart.com
+        - link "Sign In" [ref=f7e26] [cursor=pointer]:
+          - /url: /login
+        - link "Sign Up" [ref=f7e30] [cursor=pointer]:
+          - /url: /register
+    - generic [ref=f7e34]:
+      - link "FreshCart home" [ref=f7e35] [cursor=pointer]:
+        - /url: /
+        - img "FreshCart" [ref=f7e36]
+      - generic [ref=f7e37]:
+        - link "Wishlist" [ref=f7e38] [cursor=pointer]:
+          - /url: /wishlist
+        - link "Shopping cart" [ref=f7e39] [cursor=pointer]:
+          - /url: /cart
+        - status "Loading" [ref=f7e43]
+        - group [ref=f7e45]:
+          - generic "Toggle navigation menu" [ref=f7e46]
+    - search [ref=f7e48]:
+      - generic [ref=f7e49]: Search for products, brands and more
+      - searchbox "Search for products, brands and more" [ref=f7e50]
+      - button "Search" [ref=f7e51] [cursor=pointer]
+  - region "Notifications alt+T"
+  - main [ref=f7e54]:
+    - region "Forgot Password?" [ref=f7e55]:
+      - generic [ref=f7e56]:
+        - link "FreshCart home" [ref=f7e57] [cursor=pointer]:
+          - /url: /
+          - text: FreshCart
+        - heading "Forgot Password?" [level=1] [ref=f7e58]
+        - paragraph [ref=f7e59]: No worries, we'll send you a reset code
+      - list "Password reset progress" [ref=f7e60]:
+        - listitem [ref=f7e61]:
+          - generic [ref=f7e62]: Enter email address, current step
+        - listitem [aria-hidden] [ref=f7e67]
+        - listitem [ref=f7e68]:
+          - generic [ref=f7e69]: Confirm reset code
+        - listitem [aria-hidden] [ref=f7e74]
+        - listitem [ref=f7e75]:
+          - generic [ref=f7e76]: Choose a new password
+      - generic [ref=f7e82]:
+        - group [ref=f7e83]:
+          - generic [ref=f7e84]: Email Address
+          - textbox "Email Address" [ref=f7e86]:
+            - /placeholder: Enter your email address
+        - button "Send Reset Code" [ref=f7e87] [cursor=pointer]
+      - link "Back to Sign In" [ref=f7e89] [cursor=pointer]:
+        - /url: /login
+      - generic [ref=f7e92]:
+        - text: Remember your password?
+        - link "Sign In" [ref=f7e93] [cursor=pointer]:
+          - /url: /login
+  - generic [ref=f7e98] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f7e99]
+    - generic [ref=f7e103]:
+      - button "Open issues overlay" [ref=f7e104]:
+        - generic [ref=f7e105]:
+          - generic [aria-hidden] [ref=f7e106]: "0"
+          - generic [ref=f7e107]: "1"
+        - generic [ref=f7e108]: Insight
+      - button "Collapse issues badge" [ref=f7e109]

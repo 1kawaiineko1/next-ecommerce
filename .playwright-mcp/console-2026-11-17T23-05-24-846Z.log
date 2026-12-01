@@ -1,0 +1,7 @@
+[     154ms] [WARNING] [DEPRECATED] loadable is deprecated and will be removed in v3. Please use a userland util with the `unwrap` util: https://github.com/pmndrs/jotai/pull/3217 @ https://www.figma.com/webpack-artifacts/assets/vendor-1ac4623267cb0065.min.js.br:144
+[     340ms] [WARNING] Statsig is not ready to log exposures, will retry in 1 seconds @ https://www.figma.com/webpack-artifacts/assets/vendor-1ac4623267cb0065.min.js.br:144
+[     516ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://browser-intake-datadoghq.com/api/v2/rum:1
+[     557ms] [LOG] [import] git: 5401a7fba5a2112f6fa6682a2e7c6650025fc211, stamp: CAC5E588129083CC @ https://www.figma.com/webpack-artifacts/assets/vendor-1ac4623267cb0065.min.js.br:144
+[     762ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/files/7GOjynvDWj2Lnbb4IKjbXK/audios:1
+[     997ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.figma.com/design/7GOjynvDWj2Lnbb4IKjbX/Freshcart---E-Commerce-?node-id=24-6714&t=jIzosOozciuSqRqK-4:1
+[    1257ms] [LOG] Running frontend commit cecefd9eaefa79190f89c8ddc437088c6194d4ab @ https://www.figma.com/design/7GOjynvDWj2Lnbb4IKjbX/Freshcart---E-Commerce-?node-id=24-6714&t=jIzosOozciuSqRqK-4:499

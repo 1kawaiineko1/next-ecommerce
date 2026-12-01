@@ -1,0 +1,94 @@
+- generic [ref=f21e5]:
+  - generic [ref=f21e6]:
+    - generic [ref=f21e7]:
+      - generic [ref=f21e46]:
+        - application "Figma Design, 1 item selected" [active] [ref=f21e54]
+        - status [ref=f21e55]: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+        - status [ref=f21e57]
+        - generic:
+          - generic:
+            - generic:
+              - region "Comments on canvas":
+                - button "Create new comment"
+                - button [ref=f21e58]
+        - generic:
+          - region "Left sidebar":
+            - generic [ref=f21e66]:
+              - button "Main menu" [ref=f21e67]
+              - button "Expand UI for file named Freshcart [E-Commerce]" [ref=f21e68]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button "Freshcart [E-Commerce], file name": Freshcart [E-Commerce]
+                      - generic: File name
+        - generic [ref=f21e71]:
+          - generic [ref=f21e73]:
+            - generic [ref=f21e75]:
+              - generic:
+                - generic:
+                  - group "People":
+                    - generic [ref=f21e77]:
+                      - button "Follow kawaii neko" [ref=f21e78]
+                      - img [ref=f21e86]:
+                        - generic [ref=f21e87]: K
+                    - generic [ref=f21e89]:
+                      - button "Follow nagham Elashry" [ref=f21e90]
+                      - img [ref=f21e98]:
+                        - generic [ref=f21e99]: "N"
+            - button "Multiplayer tools" [ref=f21e103]
+          - button "61%, zoom and view options" [ref=f21e114]: 61%
+          - generic [ref=f21e116]:
+            - generic [ref=f21e117]:
+              - button "Present" [ref=f21e118]
+              - button "Prototype view" [ref=f21e119]
+            - button "Share" [ref=f21e121]
+      - generic:
+        - generic:
+          - generic:
+            - region "Application toolbar":
+              - generic [ref=f21e122]:
+                - toolbar "Editor" [ref=f21e124]:
+                  - generic [ref=f21e126]:
+                    - generic:
+                      - generic [ref=f21e129]:
+                        - generic [ref=f21e130]:
+                          - button "Move" [ref=f21e131]
+                          - button "Hand tool" [pressed] [ref=f21e132]
+                          - button "Comment" [ref=f21e133]
+                        - group "Frame" [ref=f21e135]:
+                          - button "Frame" [ref=f21e136]
+                          - button "Region tools" [ref=f21e137]
+                        - group "Rectangle" [ref=f21e138]:
+                          - button "Rectangle" [ref=f21e139]
+                          - button "Shape tools" [ref=f21e140]
+                        - group "Pen" [ref=f21e141]:
+                          - button "Pen" [ref=f21e142]
+                          - button "Creation tools" [ref=f21e143]
+                        - button "Text" [ref=f21e144]
+                        - button "Actions" [ref=f21e145]
+                      - text: Request sent
+                  - radiogroup "Toolbelt Mode" [ref=f21e149]:
+                    - generic [ref=f21e151]:
+                      - generic [ref=f21e153]:
+                        - radio "Design" [checked] [ref=f21e154]
+                        - generic [ref=f21e158]: Design
+                      - generic [ref=f21e159]:
+                        - radio "Motion" [ref=f21e160]
+                        - generic [ref=f21e164]: Motion
+                      - generic [ref=f21e165]:
+                        - radio "Dev Mode" [ref=f21e166]
+                        - generic [ref=f21e170]: Dev Mode
+                - generic [ref=f21e171]:
+                  - generic [ref=f21e172]: Sign up to comment, edit, inspect and more.
+                  - generic [ref=f21e173]:
+                    - button "Sign up" [ref=f21e174]
+                    - button "Continue with Google" [ref=f21e177]:
+                      - generic: Continue
+    - region "Help/zoom toolbar" [ref=f21e31]:
+      - toolbar "Help/zoom toolbar" [ref=f21e33]:
+        - button "Help" [ref=f21e36]
+  - generic:
+    - status
+    - group [ref=f21e38]:
+      - alert [ref=f21e40]
+      - alert [ref=f21e42]

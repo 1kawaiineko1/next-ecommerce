@@ -1,0 +1,98 @@
+- generic [ref=e5]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e10]:
+        - application [active] [aria-hidden] [ref=e18]
+        - status [ref=e19]: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+        - status [ref=e21]
+        - generic:
+          - generic:
+            - generic:
+              - region "Comments on canvas":
+                - button "Create new comment"
+                - button [ref=e22]
+        - generic:
+          - region "Left sidebar":
+            - generic [ref=e28]:
+              - button "Main menu" [ref=e29]
+              - button "Expand UI for file named Freshcart [E-Commerce]" [ref=e30]:
+                - generic:
+                  - generic:
+                    - generic:
+                      - button "Freshcart [E-Commerce], file name": Freshcart [E-Commerce]
+                      - generic: File name
+        - generic [ref=e33]:
+          - generic [ref=e35]:
+            - generic [ref=e37]:
+              - generic:
+                - generic:
+                  - group "People":
+                    - generic [ref=e39]:
+                      - button "Follow kawaii neko" [ref=e40]
+                      - img [ref=e48]:
+                        - generic [ref=e49]: K
+            - button "Multiplayer tools" [ref=e53]
+          - button "97%, zoom and view options" [ref=e64]: 97%
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - button "Present" [ref=e68]
+              - button "Prototype view" [ref=e69]
+            - button "Share" [ref=e71]
+      - generic:
+        - generic:
+          - generic:
+            - region "Application toolbar":
+              - generic [ref=e72]:
+                - toolbar "Editor" [ref=e74]:
+                  - generic [ref=e76]:
+                    - generic:
+                      - generic [ref=e79]:
+                        - generic [ref=e80]:
+                          - button "Move" [ref=e81]
+                          - button "Hand tool" [pressed] [ref=e82]
+                          - button "Comment" [ref=e83]
+                        - group "Frame" [ref=e85]:
+                          - button "Frame" [ref=e86]
+                          - button "Region tools" [ref=e87]
+                        - group "Rectangle" [ref=e88]:
+                          - button "Rectangle" [ref=e89]
+                          - button "Shape tools" [ref=e90]
+                        - group "Pen" [ref=e91]:
+                          - button "Pen" [ref=e92]
+                          - button "Creation tools" [ref=e93]
+                        - button "Text" [ref=e94]
+                        - button "Actions" [ref=e95]
+                      - generic [ref=e99]:
+                        - button "Move" [ref=e100]
+                        - button "Move" [ref=e101]
+                        - button "Hand tool" [pressed] [ref=e102]
+                        - button "Copy colors" [ref=e103]
+                        - button "Comment" [ref=e104]
+                        - generic [ref=e105]:
+                          - button "View only" [disabled] [ref=e107]
+                          - text: Request sent
+                  - radiogroup "Toolbelt Mode" [ref=e111]:
+                    - generic [ref=e113]:
+                      - generic [ref=e115]:
+                        - radio "Design" [checked] [ref=e116]
+                        - generic [ref=e120]: Design
+                      - generic [ref=e121]:
+                        - radio "Motion" [ref=e122]
+                        - generic [ref=e126]: Motion
+                      - generic [ref=e127]:
+                        - radio "Dev Mode" [ref=e128]
+                        - generic [ref=e132]: Dev Mode
+                - generic [ref=e133]:
+                  - generic [ref=e134]: Sign up to comment, edit, inspect and more.
+                  - generic [ref=e135]:
+                    - button "Sign up" [ref=e136]
+                    - button "Continue with Google" [ref=e139]:
+                      - generic: Continue
+    - region "Help/zoom toolbar" [ref=e142]:
+      - toolbar "Help/zoom toolbar" [ref=e144]:
+        - button "Help" [ref=e147]
+  - generic:
+    - status
+    - group [ref=e149]:
+      - alert [ref=e151]
+      - alert [ref=e153]

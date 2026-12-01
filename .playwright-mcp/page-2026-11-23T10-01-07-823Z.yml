@@ -1,0 +1,432 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "FreshCart home" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+        - img "FreshCart" [ref=f1e5]
+      - generic [ref=f1e6]:
+        - link "Wishlist" [ref=f1e7] [cursor=pointer]:
+          - /url: /wishlist
+        - link "Shopping cart" [ref=f1e8] [cursor=pointer]:
+          - /url: /cart
+        - status "Loading" [ref=f1e12]
+        - group [ref=f1e14]:
+          - generic "Toggle navigation menu" [ref=f1e15]
+    - search [ref=f1e17]:
+      - generic [ref=f1e18]: Search for products, brands and more
+      - searchbox "Search for products, brands and more" [ref=f1e19]
+      - button "Search" [ref=f1e20] [cursor=pointer]
+  - region "Notifications alt+T"
+  - main [ref=f1e21]:
+    - generic [ref=f1e22]:
+      - navigation "breadcrumb" [ref=f1e23]:
+        - list [ref=f1e24]:
+          - listitem [ref=f1e25]:
+            - link "Home" [ref=f1e26] [cursor=pointer]:
+              - /url: /
+          - listitem [aria-hidden] [ref=f1e27]
+          - listitem [ref=f1e30]:
+            - link "Women's Fashion" [ref=f1e31] [cursor=pointer]:
+              - /url: /categories/6439d58a0049ad0b52b9003f
+          - listitem [aria-hidden] [ref=f1e32]
+          - listitem [ref=f1e35]:
+            - link "Women's Clothing" [ref=f1e36] [cursor=pointer]:
+              - /url: /categories/6439d58a0049ad0b52b9003f
+          - listitem [aria-hidden] [ref=f1e37]
+          - listitem [ref=f1e40]:
+            - link "Woman Shawl" [disabled] [ref=f1e41]
+      - generic [ref=f1e42]:
+        - generic [ref=f1e44]:
+          - generic [ref=f1e45]:
+            - generic [ref=f1e46]:
+              - img "main-img-0" [ref=f1e48]
+              - img "main-img-1" [ref=f1e50]
+              - img "main-img-2" [ref=f1e52]
+              - img "main-img-3" [ref=f1e54]
+            - generic [ref=f1e55] [cursor=pointer]
+            - generic [ref=f1e56] [cursor=pointer]
+          - generic [ref=f1e58]:
+            - img "thumbnail-img-0" [ref=f1e60] [cursor=pointer]
+            - img "thumbnail-img-1" [ref=f1e62] [cursor=pointer]
+            - img "thumbnail-img-2" [ref=f1e64] [cursor=pointer]
+            - img "thumbnail-img-3" [ref=f1e66] [cursor=pointer]
+        - generic "Product details" [ref=f1e68]:
+          - generic [ref=f1e69]:
+            - generic [ref=f1e70]:
+              - generic [ref=f1e71]: Women's Fashion
+              - generic [ref=f1e72]: DeFacto
+            - heading "Woman Shawl" [level=1] [ref=f1e73]
+            - generic [ref=f1e75]:
+              - img "4.1 out of 5 stars" [ref=f1e76]
+              - generic [ref=f1e87]: 4.1 (57 reviews)
+            - paragraph [ref=f1e88]: 149 EGP
+            - paragraph [ref=f1e89]: In Stock
+            - paragraph [ref=f1e92]: Material Polyester Blend Colour Name Multicolour Department Women
+            - generic [ref=f1e93]:
+              - text: Quantity
+              - generic [ref=f1e95]:
+                - group "Product quantity" [ref=f1e96]:
+                  - button "Decrease quantity" [disabled]
+                  - generic [ref=f1e97]: "1"
+                  - button "Increase quantity" [ref=f1e98] [cursor=pointer]
+                - generic [ref=f1e99]: 220 available
+            - generic [ref=f1e100]:
+              - generic [ref=f1e101]: "Total Price:"
+              - generic [ref=f1e102]: 149.00 EGP
+            - generic [ref=f1e103]:
+              - button "Add to Cart" [ref=f1e104] [cursor=pointer]
+              - button "Buy Now" [ref=f1e105] [cursor=pointer]
+            - generic [ref=f1e106]:
+              - button "Add to Wishlist" [ref=f1e107] [cursor=pointer]
+              - button "Share product" [ref=f1e108] [cursor=pointer]
+            - paragraph [ref=f1e109]
+            - generic [ref=f1e110]:
+              - generic [ref=f1e118]:
+                - generic [ref=f1e119]: Free Delivery
+                - generic [ref=f1e120]: On orders over 500 EGP
+              - generic [ref=f1e126]:
+                - generic [ref=f1e127]: 30 Days Return
+                - generic [ref=f1e128]: Easy return policy
+              - generic [ref=f1e134]:
+                - generic [ref=f1e135]: Secure Payment
+                - generic [ref=f1e136]: 100% secure transactions
+      - generic [ref=f1e137]:
+        - tablist "Product information" [ref=f1e138]:
+          - tab "Product Details" [selected] [ref=f1e139] [cursor=pointer]
+          - tab "Reviews (57)" [ref=f1e140] [cursor=pointer]
+          - tab "Shipping & Returns" [ref=f1e141] [cursor=pointer]
+        - tabpanel "Product Details" [ref=f1e142]:
+          - generic [ref=f1e143]:
+            - generic [ref=f1e144]:
+              - heading "About this Product" [level=2] [ref=f1e145]
+              - paragraph [ref=f1e146]: Material Polyester Blend Colour Name Multicolour Department Women
+            - generic [ref=f1e147]:
+              - heading "Product Information" [level=3] [ref=f1e148]
+              - generic [ref=f1e149]:
+                - generic [ref=f1e150]:
+                  - term [ref=f1e151]: Category
+                  - definition [ref=f1e152]: Women's Fashion
+                - generic [ref=f1e153]:
+                  - term [ref=f1e154]: Subcategory
+                  - definition [ref=f1e155]: Women's Clothing
+                - generic [ref=f1e156]:
+                  - term [ref=f1e157]: Brand
+                  - definition [ref=f1e158]: DeFacto
+                - generic [ref=f1e159]:
+                  - term [ref=f1e160]: Items Sold
+                  - definition [ref=f1e161]: 3,755+ sold
+            - generic [ref=f1e162]:
+              - heading "Key Features" [level=3] [ref=f1e163]
+              - list [ref=f1e164]:
+                - listitem [ref=f1e165]: Premium Quality Product
+                - listitem [ref=f1e168]: 100% Authentic Guarantee
+                - listitem [ref=f1e171]: Fast & Secure Packaging
+                - listitem [ref=f1e174]: Quality Tested
+      - region "You May Also Like" [ref=f1e177]:
+        - generic [ref=f1e178]:
+          - heading "You May Also Like" [level=2] [ref=f1e181]
+          - generic [ref=f1e182]:
+            - button "Previous products" [ref=f1e183] [cursor=pointer]
+            - button "Next products" [ref=f1e184] [cursor=pointer]
+        - generic [ref=f1e185]:
+          - generic [ref=f1e187]:
+            - generic [ref=f1e188]:
+              - img "Woman Shawl" [ref=f1e189]
+              - generic [ref=f1e190]:
+                - button "Add Woman Shawl to wishlist" [ref=f1e191] [cursor=pointer]
+                - button "Compare Woman Shawl" [ref=f1e192] [cursor=pointer]
+                - link [ref=f1e193] [cursor=pointer]:
+                  - /url: /products/6428eb43dc1175abc65ca0b3
+                  - button "View Woman Shawl" [ref=f1e194]
+            - generic [ref=f1e195]:
+              - paragraph [ref=f1e196]: Women's Fashion
+              - link [ref=f1e197] [cursor=pointer]:
+                - /url: /products/6428eb43dc1175abc65ca0b3
+                - heading "Woman Shawl" [level=2] [ref=f1e198]
+              - generic [ref=f1e199]:
+                - img "4.0 out of 5 stars" [ref=f1e200]
+                - generic [ref=f1e230]: 4.0 (54)
+              - generic [ref=f1e231]:
+                - generic [ref=f1e232]: 149 EGP
+                - button "Add Woman Shawl to cart" [ref=f1e234] [cursor=pointer]
+          - generic [ref=f1e236]:
+            - generic [ref=f1e237]:
+              - img "Woman Shawl" [ref=f1e238]
+              - generic [ref=f1e239]:
+                - button "Add Woman Shawl to wishlist" [ref=f1e240] [cursor=pointer]
+                - button "Compare Woman Shawl" [ref=f1e241] [cursor=pointer]
+                - link [ref=f1e242] [cursor=pointer]:
+                  - /url: /products/6428ead5dc1175abc65ca0ad
+                  - button "View Woman Shawl" [ref=f1e243]
+            - generic [ref=f1e244]:
+              - paragraph [ref=f1e245]: Women's Fashion
+              - link [ref=f1e246] [cursor=pointer]:
+                - /url: /products/6428ead5dc1175abc65ca0ad
+                - heading "Woman Shawl" [level=2] [ref=f1e247]
+              - generic [ref=f1e248]:
+                - img "4.0 out of 5 stars" [ref=f1e249]
+                - generic [ref=f1e279]: 4.0 (38)
+              - generic [ref=f1e280]:
+                - generic [ref=f1e281]: 149 EGP
+                - button "Add Woman Shawl to cart" [ref=f1e283] [cursor=pointer]
+          - generic [ref=f1e285]:
+            - generic [ref=f1e286]:
+              - img "Woman Shawl" [ref=f1e287]
+              - generic [ref=f1e288]:
+                - button "Add Woman Shawl to wishlist" [ref=f1e289] [cursor=pointer]
+                - button "Compare Woman Shawl" [ref=f1e290] [cursor=pointer]
+                - link [ref=f1e291] [cursor=pointer]:
+                  - /url: /products/6428e997dc1175abc65ca0a1
+                  - button "View Woman Shawl" [ref=f1e292]
+            - generic [ref=f1e293]:
+              - paragraph [ref=f1e294]: Women's Fashion
+              - link [ref=f1e295] [cursor=pointer]:
+                - /url: /products/6428e997dc1175abc65ca0a1
+                - heading "Woman Shawl" [level=2] [ref=f1e296]
+              - generic [ref=f1e297]:
+                - img "4.0 out of 5 stars" [ref=f1e298]
+                - generic [ref=f1e328]: 4.0 (26)
+              - generic [ref=f1e329]:
+                - generic [ref=f1e330]: 149 EGP
+                - button "Add Woman Shawl to cart" [ref=f1e332] [cursor=pointer]
+          - generic [ref=f1e334]:
+            - generic [ref=f1e335]:
+              - img "Woman Shawl" [ref=f1e336]
+              - generic [ref=f1e337]:
+                - button "Add Woman Shawl to wishlist" [ref=f1e338] [cursor=pointer]
+                - button "Compare Woman Shawl" [ref=f1e339] [cursor=pointer]
+                - link [ref=f1e340] [cursor=pointer]:
+                  - /url: /products/6428e884dc1175abc65ca096
+                  - button "View Woman Shawl" [ref=f1e341]
+            - generic [ref=f1e342]:
+              - paragraph [ref=f1e343]: Women's Fashion
+              - link [ref=f1e344] [cursor=pointer]:
+                - /url: /products/6428e884dc1175abc65ca096
+                - heading "Woman Shawl" [level=2] [ref=f1e345]
+              - generic [ref=f1e346]:
+                - img "4.7 out of 5 stars" [ref=f1e347]
+                - generic [ref=f1e378]: 4.7 (15)
+              - generic [ref=f1e379]:
+                - generic [ref=f1e380]: 349 EGP
+                - button "Add Woman Shawl to cart" [ref=f1e382] [cursor=pointer]
+          - generic [ref=f1e384]:
+            - generic [ref=f1e385]:
+              - img "Woman Bordeaux Long Sleeve Blouse BORDEAUX" [ref=f1e386]
+              - generic [ref=f1e387]: "-30%"
+              - generic [ref=f1e388]:
+                - button "Add Woman Bordeaux Long Sleeve Blouse BORDEAUX to wishlist" [ref=f1e389] [cursor=pointer]
+                - button "Compare Woman Bordeaux Long Sleeve Blouse BORDEAUX" [ref=f1e390] [cursor=pointer]
+                - link [ref=f1e391] [cursor=pointer]:
+                  - /url: /products/6428e7ecdc1175abc65ca090
+                  - button "View Woman Bordeaux Long Sleeve Blouse BORDEAUX" [ref=f1e392]
+            - generic [ref=f1e393]:
+              - paragraph [ref=f1e394]: Women's Fashion
+              - link [ref=f1e395] [cursor=pointer]:
+                - /url: /products/6428e7ecdc1175abc65ca090
+                - heading "Woman Bordeaux Long Sleeve Blouse BORDEAUX" [level=2] [ref=f1e396]
+              - generic [ref=f1e397]:
+                - img "4.2 out of 5 stars" [ref=f1e398]
+                - generic [ref=f1e429]: 4.2 (18)
+              - generic [ref=f1e430]:
+                - generic [ref=f1e431]:
+                  - generic [ref=f1e432]: 349 EGP
+                  - generic [ref=f1e433]: 499 EGP
+                - button "Add Woman Bordeaux Long Sleeve Blouse BORDEAUX to cart" [ref=f1e434] [cursor=pointer]
+          - generic [ref=f1e436]:
+            - generic [ref=f1e437]:
+              - img "Woman Brown Long Sleeve Tunic LT.CAMEL" [ref=f1e438]
+              - generic [ref=f1e439]: "-28%"
+              - generic [ref=f1e440]:
+                - button "Add Woman Brown Long Sleeve Tunic LT.CAMEL to wishlist" [ref=f1e441] [cursor=pointer]
+                - button "Compare Woman Brown Long Sleeve Tunic LT.CAMEL" [ref=f1e442] [cursor=pointer]
+                - link [ref=f1e443] [cursor=pointer]:
+                  - /url: /products/6428e778dc1175abc65ca08a
+                  - button "View Woman Brown Long Sleeve Tunic LT.CAMEL" [ref=f1e444]
+            - generic [ref=f1e445]:
+              - paragraph [ref=f1e446]: Women's Fashion
+              - link [ref=f1e447] [cursor=pointer]:
+                - /url: /products/6428e778dc1175abc65ca08a
+                - heading "Woman Brown Long Sleeve Tunic LT.CAMEL" [level=2] [ref=f1e448]
+              - generic [ref=f1e449]:
+                - img "3.9 out of 5 stars" [ref=f1e450]
+                - generic [ref=f1e480]: 3.9 (25)
+              - generic [ref=f1e481]:
+                - generic [ref=f1e482]:
+                  - generic [ref=f1e483]: 359 EGP
+                  - generic [ref=f1e484]: 499 EGP
+                - button "Add Woman Brown Long Sleeve Tunic LT.CAMEL to cart" [ref=f1e485] [cursor=pointer]
+          - generic [ref=f1e487]:
+            - generic [ref=f1e488]:
+              - img "Woman Standart Fit Knitted Cardigan" [ref=f1e489]
+              - generic [ref=f1e490]: "-10%"
+              - generic [ref=f1e491]:
+                - button "Add Woman Standart Fit Knitted Cardigan to wishlist" [ref=f1e492] [cursor=pointer]
+                - button "Compare Woman Standart Fit Knitted Cardigan" [ref=f1e493] [cursor=pointer]
+                - link [ref=f1e494] [cursor=pointer]:
+                  - /url: /products/6428e5e6dc1175abc65ca084
+                  - button "View Woman Standart Fit Knitted Cardigan" [ref=f1e495]
+            - generic [ref=f1e496]:
+              - paragraph [ref=f1e497]: Women's Fashion
+              - link [ref=f1e498] [cursor=pointer]:
+                - /url: /products/6428e5e6dc1175abc65ca084
+                - heading "Woman Standart Fit Knitted Cardigan" [level=2] [ref=f1e499]
+              - generic [ref=f1e500]:
+                - img "4.4 out of 5 stars" [ref=f1e501]
+                - generic [ref=f1e532]: 4.4 (21)
+              - generic [ref=f1e533]:
+                - generic [ref=f1e534]:
+                  - generic [ref=f1e535]: 449 EGP
+                  - generic [ref=f1e536]: 499 EGP
+                - button "Add Woman Standart Fit Knitted Cardigan to cart" [ref=f1e537] [cursor=pointer]
+          - generic [ref=f1e539]:
+            - generic [ref=f1e540]:
+              - img "Relaxed Fit Knitted Joggers Lilac" [ref=f1e541]
+              - generic [ref=f1e542]: "-62%"
+              - generic [ref=f1e543]:
+                - button "Add Relaxed Fit Knitted Joggers Lilac to wishlist" [ref=f1e544] [cursor=pointer]
+                - button "Compare Relaxed Fit Knitted Joggers Lilac" [ref=f1e545] [cursor=pointer]
+                - link [ref=f1e546] [cursor=pointer]:
+                  - /url: /products/6428e509dc1175abc65ca07e
+                  - button "View Relaxed Fit Knitted Joggers Lilac" [ref=f1e547]
+            - generic [ref=f1e548]:
+              - paragraph [ref=f1e549]: Women's Fashion
+              - link [ref=f1e550] [cursor=pointer]:
+                - /url: /products/6428e509dc1175abc65ca07e
+                - heading "Relaxed Fit Knitted Joggers Lilac" [level=2] [ref=f1e551]
+              - generic [ref=f1e552]:
+                - img "4.0 out of 5 stars" [ref=f1e553]
+                - generic [ref=f1e583]: 4.0 (12)
+              - generic [ref=f1e584]:
+                - generic [ref=f1e585]:
+                  - generic [ref=f1e586]: 189 EGP
+                  - generic [ref=f1e587]: 499 EGP
+                - button "Add Relaxed Fit Knitted Joggers Lilac to cart" [ref=f1e588] [cursor=pointer]
+  - region "Shopping benefits" [ref=f1e589]:
+    - list [ref=f1e590]:
+      - listitem [ref=f1e591]:
+        - generic [ref=f1e598]:
+          - generic [ref=f1e599]: Free Shipping
+          - generic [ref=f1e600]: On orders over 500 EGP
+      - listitem [ref=f1e601]:
+        - generic [ref=f1e606]:
+          - generic [ref=f1e607]: Easy Returns
+          - generic [ref=f1e608]: 14-day return policy
+      - listitem [ref=f1e609]:
+        - generic [ref=f1e614]:
+          - generic [ref=f1e615]: Secure Payment
+          - generic [ref=f1e616]: 100% secure checkout
+      - listitem [ref=f1e617]:
+        - generic [ref=f1e622]:
+          - generic [ref=f1e623]: 24/7 Support
+          - generic [ref=f1e624]: Contact us anytime
+  - contentinfo [ref=f1e625]:
+    - generic [ref=f1e626]:
+      - generic [ref=f1e627]:
+        - link "FreshCart home" [ref=f1e628] [cursor=pointer]:
+          - /url: /
+          - img "FreshCart" [ref=f1e629]
+        - paragraph [ref=f1e630]: FreshCart is your one-stop destination for quality products. From fashion to electronics, we bring you the best brands at competitive prices with a seamless shopping experience.
+        - list [ref=f1e631]:
+          - listitem [ref=f1e632]:
+            - link "+1 (800) 123-4567" [ref=f1e633] [cursor=pointer]:
+              - /url: tel:+18001234567
+          - listitem [ref=f1e637]:
+            - link "support@freshcart.com" [ref=f1e638] [cursor=pointer]:
+              - /url: mailto:support@freshcart.com
+          - listitem [ref=f1e643]:
+            - link "123 Commerce Street, New York, NY 10001" [ref=f1e644] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=123+Commerce+Street,+New+York,+NY+10001
+        - list "Social media" [ref=f1e649]:
+          - listitem [ref=f1e650]:
+            - link "Facebook" [ref=f1e651] [cursor=pointer]:
+              - /url: https://www.facebook.com
+          - listitem [ref=f1e654]:
+            - link "Twitter" [ref=f1e655] [cursor=pointer]:
+              - /url: https://www.twitter.com
+          - listitem [ref=f1e658]:
+            - link "Instagram" [ref=f1e659] [cursor=pointer]:
+              - /url: https://www.instagram.com
+          - listitem [ref=f1e662]:
+            - link "YouTube" [ref=f1e663] [cursor=pointer]:
+              - /url: https://www.youtube.com
+      - navigation "Shop links" [ref=f1e666]:
+        - heading "Shop" [level=2] [ref=f1e667]
+        - list [ref=f1e668]:
+          - listitem [ref=f1e669]:
+            - link "All Products" [ref=f1e670] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f1e671]:
+            - link "Categories" [ref=f1e672] [cursor=pointer]:
+              - /url: /categories
+          - listitem [ref=f1e673]:
+            - link "Brands" [ref=f1e674] [cursor=pointer]:
+              - /url: /brands
+          - listitem [ref=f1e675]:
+            - link "Electronics" [ref=f1e676] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f1e677]:
+            - link "Men's Fashion" [ref=f1e678] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f1e679]:
+            - link "Women's Fashion" [ref=f1e680] [cursor=pointer]:
+              - /url: /products
+      - navigation "Account links" [ref=f1e681]:
+        - heading "Account" [level=2] [ref=f1e682]
+        - list [ref=f1e683]:
+          - listitem [ref=f1e684]:
+            - link "My Account" [ref=f1e685] [cursor=pointer]:
+              - /url: /profile
+          - listitem [ref=f1e686]:
+            - link "Order History" [ref=f1e687] [cursor=pointer]:
+              - /url: /allorders
+          - listitem [ref=f1e688]:
+            - link "Wishlist" [ref=f1e689] [cursor=pointer]:
+              - /url: /wishlist
+          - listitem [ref=f1e690]:
+            - link "Shopping Cart" [ref=f1e691] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=f1e692]:
+            - link "Sign In" [ref=f1e693] [cursor=pointer]:
+              - /url: /login
+          - listitem [ref=f1e694]:
+            - link "Create Account" [ref=f1e695] [cursor=pointer]:
+              - /url: /register
+      - navigation "Support links" [ref=f1e696]:
+        - heading "Support" [level=2] [ref=f1e697]
+        - list [ref=f1e698]:
+          - listitem [ref=f1e699]:
+            - link "Contact Us" [ref=f1e700] [cursor=pointer]:
+              - /url: mailto:support@freshcart.com
+          - listitem [ref=f1e701]:
+            - link "Help Center" [ref=f1e702] [cursor=pointer]:
+              - /url: /support
+          - listitem [ref=f1e703]:
+            - link "Shipping Info" [ref=f1e704] [cursor=pointer]:
+              - /url: /support/shipping
+          - listitem [ref=f1e705]:
+            - link "Returns & Refunds" [ref=f1e706] [cursor=pointer]:
+              - /url: /support/returns
+          - listitem [ref=f1e707]:
+            - link "Track Order" [ref=f1e708] [cursor=pointer]:
+              - /url: /allorders
+      - navigation "Legal links" [ref=f1e709]:
+        - heading "Legal" [level=2] [ref=f1e710]
+        - list [ref=f1e711]:
+          - listitem [ref=f1e712]:
+            - link "Privacy Policy" [ref=f1e713] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=f1e714]:
+            - link "Terms of Service" [ref=f1e715] [cursor=pointer]:
+              - /url: /terms-of-service
+          - listitem [ref=f1e716]:
+            - link "Cookie Policy" [ref=f1e717] [cursor=pointer]:
+              - /url: /cookie-policy
+    - generic [ref=f1e719]:
+      - paragraph [ref=f1e720]: © 2026 FreshCart. All rights reserved.
+      - list "Accepted payment methods" [ref=f1e721]:
+        - listitem [ref=f1e722]:
+          - generic [ref=f1e725]: Visa
+        - listitem [ref=f1e726]:
+          - generic [ref=f1e729]: Mastercard
+        - listitem [ref=f1e730]:
+          - generic [ref=f1e733]: PayPal

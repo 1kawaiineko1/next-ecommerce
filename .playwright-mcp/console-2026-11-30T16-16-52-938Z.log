@@ -1,0 +1,3 @@
+[    2294ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://ecommerce-route-ashen.vercel.app/deals?_rsc=1r34m:1
+[    3010ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://ecommerce-route-ashen.vercel.app/register?_rsc=1r34m:1
+[   28079ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://ecommerce-route-ashen.vercel.app/register?_rsc=1r34m:1

@@ -1,0 +1,18 @@
+[     950ms] [LOG] Running frontend commit e40fb63956b5f0f7186069c6f68db740d4d97614 @ https://www.figma.com/design/7GOjynvDWj2Lnbb4IKjbXK/Freshcart---E-Commerce-?node-id=16-4909&t=s8YkTzkqj47quDo2-4:712
+[    2728ms] [WARNING] [DEPRECATED] loadable is deprecated and will be removed in v3. Please use a userland util with the `unwrap` util: https://github.com/pmndrs/jotai/pull/3217 @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    3123ms] [WARNING] Statsig is not ready to log exposures, will retry in 1 seconds @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    3126ms] [LOG] Loaded 195 scripts (12206434b), 195 from cache (12206434b) @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    3169ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://browser-intake-datadoghq.com/api/v2/rum:1
+[    3294ms] [LOG] [import] git: 1c94920944ac8a14625ea44bb7cf0031ea8e974c, stamp: CF32A1A1EF3E7B29 @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    3625ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.figma.com/api/files/7GOjynvDWj2Lnbb4IKjbXK/audios:1
+[    3843ms] [WARNING] pixel already configured. @ https://pixel.byspotify.com/ping.min.js:1
+[    4800ms] [INFO] [Sprigma] Sprig SDK is ready @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    5164ms] [INFO] [Fullscreen] Booting... (emscripten version 4.0.21) @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    5204ms] [INFO] [GPU] graphicsAPI:"WebGL 1", vendor:"Google Inc. (AMD)", renderer:"ANGLE (AMD, AMD Radeon RX 7800 XT (0x0000747E) Direct3D11 vs_5_0 ps_5_0, D3D11)" version:"OpenGL ES 2.0 (WebGL 1.0 (OpenGL ES 2.0 Chromium))" @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    5208ms] [LOG] [Fullscreen] Ready in 1579.1ms @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    5210ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://www.figma.com/webpack-artifacts/assets/53962-a1c0a374b1d1a36e.min.js.br:1670
+[    5212ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ https://www.figma.com/webpack-artifacts/assets/82162-f9721cd8cd3816e3.min.js.br:32
+[    5213ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ https://www.figma.com/webpack-artifacts/assets/82162-f9721cd8cd3816e3.min.js.br:32
+[    5308ms] [INFO] [FullscreenApp] calling setEditorTheme and setting preference light @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    5324ms] [INFO] [MultiplayerSession] connecting to wss://www.figma.com/api/multiplayer/7GOjynvDWj2Lnbb4IKjbXK?role=editor&tracking_session_id=y8Sd8NokOkE6A6Sq&version=279&recentReload=0&file-load-streaming-compression=&scenegraph-queries-initial-nodes=16%3A4909&client_release=e40fb63956b5f0f7186069c6f68db740d4d97614&force-dpl-journaled-reconnect=1 @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143
+[    5331ms] [INFO] [MultiplayerSession] Joining file version 106 (initial load) @ https://www.figma.com/webpack-artifacts/assets/vendor-dced999807bc1189.min.js.br:143

@@ -1,0 +1,43 @@
+- generic [ref=f21e6]:
+  - link "Figma logo that can be used to navigate to homepage" [ref=f21e8] [cursor=pointer]:
+    - /url: /
+  - heading "The page you are looking for can't be found." [level=2] [ref=f21e17]
+  - generic [ref=f21e22]:
+    - link [ref=f21e24] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f21e31]:
+      - link "FigJam" [ref=f21e32] [cursor=pointer]:
+        - /url: /figjam
+      - link "Enterprise" [ref=f21e33] [cursor=pointer]:
+        - /url: /enterprise
+      - link "Learn" [ref=f21e34] [cursor=pointer]:
+        - /url: https://help.figma.com
+      - link "Education" [ref=f21e35] [cursor=pointer]:
+        - /url: /education
+      - link "Careers" [ref=f21e36] [cursor=pointer]:
+        - /url: /careers
+      - link "Pricing" [ref=f21e37] [cursor=pointer]:
+        - /url: /pricing
+      - link "Developers" [ref=f21e38] [cursor=pointer]:
+        - /url: /developers
+      - link "Blog" [ref=f21e39] [cursor=pointer]:
+        - /url: /blog
+      - link "Downloads" [ref=f21e40] [cursor=pointer]:
+        - /url: /downloads
+      - link "Releases" [ref=f21e41] [cursor=pointer]:
+        - /url: https://www.figma.com/release-notes/
+      - link "Security" [ref=f21e42] [cursor=pointer]:
+        - /url: /security
+      - link "Legal" [ref=f21e43] [cursor=pointer]:
+        - /url: /legal
+      - link "Contact" [ref=f21e44] [cursor=pointer]:
+        - /url: /contact
+    - generic [ref=f21e45]:
+      - link [ref=f21e46] [cursor=pointer]:
+        - /url: https://twitter.com/figma
+      - link [ref=f21e50] [cursor=pointer]:
+        - /url: https://www.youtube.com/figmadesign
+      - link [ref=f21e54] [cursor=pointer]:
+        - /url: https://www.instagram.com/figmadesign
+      - link [ref=f21e58] [cursor=pointer]:
+        - /url: https://www.facebook.com/figmadesign

@@ -1,0 +1,262 @@
+- generic [active] [ref=f7e1]:
+  - banner [ref=f7e2]:
+    - generic [ref=f7e4]:
+      - generic [ref=f7e5]:
+        - generic [ref=f7e6]: Free Shipping on Orders 500 EGP
+        - generic [ref=f7e12]: New Arrivals Daily
+      - generic [ref=f7e17]:
+        - link "+1 (800) 123-4567" [ref=f7e18] [cursor=pointer]:
+          - /url: tel:+18001234567
+        - link "support@freshcart.com" [ref=f7e21] [cursor=pointer]:
+          - /url: mailto:support@freshcart.com
+        - link "Sign In" [ref=f7e26] [cursor=pointer]:
+          - /url: /login
+        - link "Sign Up" [ref=f7e30] [cursor=pointer]:
+          - /url: /register
+    - generic [ref=f7e34]:
+      - link "FreshCart home" [ref=f7e35] [cursor=pointer]:
+        - /url: /
+        - img "FreshCart" [ref=f7e36]
+      - generic [ref=f7e37]:
+        - search [ref=f7e38]:
+          - generic [ref=f7e39]: Search for products, brands and more
+          - searchbox "Search for products, brands and more" [ref=f7e40]
+          - button "Search" [ref=f7e41] [cursor=pointer]
+        - navigation "Main navigation" [ref=f7e42]:
+          - link "Home" [ref=f7e43] [cursor=pointer]:
+            - /url: /
+          - link "Shop" [ref=f7e44] [cursor=pointer]:
+            - /url: /products
+          - group [ref=f7e45]:
+            - generic "Categories" [ref=f7e46] [cursor=pointer]
+          - link "Brands" [ref=f7e49] [cursor=pointer]:
+            - /url: /brands
+      - link "Support 24/7 Help" [ref=f7e54] [cursor=pointer]:
+        - /url: /support
+        - generic [ref=f7e55]: Support
+        - generic [ref=f7e56]: 24/7 Help
+      - generic [ref=f7e57]:
+        - link "Wishlist" [ref=f7e58] [cursor=pointer]:
+          - /url: /wishlist
+        - link "Shopping cart" [ref=f7e59] [cursor=pointer]:
+          - /url: /cart
+        - status "Loading" [ref=f7e63]
+  - region "Notifications alt+T"
+  - main [ref=f7e65]:
+    - region "Welcome to FreshCart" [ref=f7e66]:
+      - generic [ref=f7e67]:
+        - heading "Welcome to FreshCart" [level=1] [ref=f7e68]
+        - paragraph [ref=f7e69]: Join thousands of happy customers who enjoy fresh groceries delivered right to their doorstep.
+      - list [ref=f7e70]:
+        - listitem [ref=f7e71]:
+          - generic [ref=f7e75]:
+            - heading "Premium Quality" [level=2] [ref=f7e76]
+            - paragraph [ref=f7e77]: Premium quality products sourced from trusted suppliers.
+        - listitem [ref=f7e78]:
+          - generic [ref=f7e85]:
+            - heading "Fast Delivery" [level=2] [ref=f7e86]
+            - paragraph [ref=f7e87]: Same-day delivery available in most areas
+        - listitem [ref=f7e88]:
+          - generic [ref=f7e93]:
+            - heading "Secure Shopping" [level=2] [ref=f7e94]
+            - paragraph [ref=f7e95]: Your data and payments are completely secure
+      - figure "Sarah Johnson Sarah Johnson 5 out of 5 stars" [ref=f7e96]:
+        - generic [ref=f7e97]:
+          - img "Sarah Johnson" [ref=f7e98]
+          - generic [ref=f7e99]:
+            - paragraph [ref=f7e100]: Sarah Johnson
+            - generic "5 out of 5 stars" [ref=f7e101]
+        - blockquote [ref=f7e112]: “FreshCart has transformed my shopping experience. The quality of the products is outstanding, and the delivery is always on time. Highly recommend!”
+    - region "Create Your Account" [ref=f7e113]:
+      - generic [ref=f7e114]:
+        - heading "Create Your Account" [level=2] [ref=f7e115]
+        - paragraph [ref=f7e116]: Start your fresh journey with us today
+      - generic [ref=f7e117]:
+        - button "Google" [ref=f7e118] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f7e119]: G
+          - text: Google
+        - button "Facebook" [ref=f7e120] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f7e121]: f
+          - text: Facebook
+      - generic [ref=f7e122]: or
+      - generic [ref=f7e126]:
+        - group [ref=f7e127]:
+          - generic [ref=f7e128]:
+            - text: Name
+            - generic [aria-hidden] [ref=f7e129]: "*"
+          - textbox "Name" [ref=f7e130]:
+            - /placeholder: Ali
+        - group [ref=f7e131]:
+          - generic [ref=f7e132]:
+            - text: Email
+            - generic [aria-hidden] [ref=f7e133]: "*"
+          - textbox "Email" [ref=f7e134]:
+            - /placeholder: ali@example.com
+        - group [ref=f7e135]:
+          - generic [ref=f7e136]:
+            - text: Password
+            - generic [aria-hidden] [ref=f7e137]: "*"
+          - textbox "Password" [ref=f7e138]:
+            - /placeholder: create a strong password
+          - generic [ref=f7e139]:
+            - 'generic "Password strength: Weak" [ref=f7e140]'
+            - generic [ref=f7e144]: Weak
+          - paragraph [ref=f7e145]: Must be at least 8 characters with numbers and symbols
+        - group [ref=f7e146]:
+          - generic [ref=f7e147]:
+            - text: Confirm Password
+            - generic [aria-hidden] [ref=f7e148]: "*"
+          - textbox "Confirm Password" [ref=f7e149]:
+            - /placeholder: confirm your password
+        - group [ref=f7e150]:
+          - generic [ref=f7e151]:
+            - text: Phone Number
+            - generic [aria-hidden] [ref=f7e152]: "*"
+          - textbox "Phone Number" [ref=f7e153]:
+            - /placeholder: +1 234 567 8900
+        - generic [ref=f7e154]:
+          - checkbox "I agree to the Terms of Service and Privacy Policy" [ref=f7e155]
+          - generic [ref=f7e156]: I agree to the Terms of Service and Privacy Policy *
+        - button "Create My Account" [ref=f7e157] [cursor=pointer]
+      - generic [ref=f7e158]:
+        - text: Already have an account?
+        - link "Sign In" [ref=f7e159] [cursor=pointer]:
+          - /url: /login
+  - region "Shopping benefits" [ref=f7e160]:
+    - list [ref=f7e161]:
+      - listitem [ref=f7e162]:
+        - generic [ref=f7e169]:
+          - generic [ref=f7e170]: Free Shipping
+          - generic [ref=f7e171]: On orders over 500 EGP
+      - listitem [ref=f7e172]:
+        - generic [ref=f7e177]:
+          - generic [ref=f7e178]: Easy Returns
+          - generic [ref=f7e179]: 14-day return policy
+      - listitem [ref=f7e180]:
+        - generic [ref=f7e185]:
+          - generic [ref=f7e186]: Secure Payment
+          - generic [ref=f7e187]: 100% secure checkout
+      - listitem [ref=f7e188]:
+        - generic [ref=f7e193]:
+          - generic [ref=f7e194]: 24/7 Support
+          - generic [ref=f7e195]: Contact us anytime
+  - contentinfo [ref=f7e196]:
+    - generic [ref=f7e197]:
+      - generic [ref=f7e198]:
+        - link "FreshCart home" [ref=f7e199] [cursor=pointer]:
+          - /url: /
+          - img "FreshCart" [ref=f7e200]
+        - paragraph [ref=f7e201]: FreshCart is your one-stop destination for quality products. From fashion to electronics, we bring you the best brands at competitive prices with a seamless shopping experience.
+        - list [ref=f7e202]:
+          - listitem [ref=f7e203]:
+            - link "+1 (800) 123-4567" [ref=f7e204] [cursor=pointer]:
+              - /url: tel:+18001234567
+          - listitem [ref=f7e208]:
+            - link "support@freshcart.com" [ref=f7e209] [cursor=pointer]:
+              - /url: mailto:support@freshcart.com
+          - listitem [ref=f7e214]:
+            - link "123 Commerce Street, New York, NY 10001" [ref=f7e215] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=123+Commerce+Street,+New+York,+NY+10001
+        - list "Social media" [ref=f7e220]:
+          - listitem [ref=f7e221]:
+            - link "Facebook" [ref=f7e222] [cursor=pointer]:
+              - /url: https://www.facebook.com
+          - listitem [ref=f7e225]:
+            - link "Twitter" [ref=f7e226] [cursor=pointer]:
+              - /url: https://www.twitter.com
+          - listitem [ref=f7e229]:
+            - link "Instagram" [ref=f7e230] [cursor=pointer]:
+              - /url: https://www.instagram.com
+          - listitem [ref=f7e233]:
+            - link "YouTube" [ref=f7e234] [cursor=pointer]:
+              - /url: https://www.youtube.com
+      - navigation "Shop links" [ref=f7e237]:
+        - heading "Shop" [level=2] [ref=f7e238]
+        - list [ref=f7e239]:
+          - listitem [ref=f7e240]:
+            - link "All Products" [ref=f7e241] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f7e242]:
+            - link "Categories" [ref=f7e243] [cursor=pointer]:
+              - /url: /categories
+          - listitem [ref=f7e244]:
+            - link "Brands" [ref=f7e245] [cursor=pointer]:
+              - /url: /brands
+          - listitem [ref=f7e246]:
+            - link "Electronics" [ref=f7e247] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f7e248]:
+            - link "Men's Fashion" [ref=f7e249] [cursor=pointer]:
+              - /url: /products
+          - listitem [ref=f7e250]:
+            - link "Women's Fashion" [ref=f7e251] [cursor=pointer]:
+              - /url: /products
+      - navigation "Account links" [ref=f7e252]:
+        - heading "Account" [level=2] [ref=f7e253]
+        - list [ref=f7e254]:
+          - listitem [ref=f7e255]:
+            - link "My Account" [ref=f7e256] [cursor=pointer]:
+              - /url: /profile
+          - listitem [ref=f7e257]:
+            - link "Order History" [ref=f7e258] [cursor=pointer]:
+              - /url: /allorders
+          - listitem [ref=f7e259]:
+            - link "Wishlist" [ref=f7e260] [cursor=pointer]:
+              - /url: /wishlist
+          - listitem [ref=f7e261]:
+            - link "Shopping Cart" [ref=f7e262] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=f7e263]:
+            - link "Sign In" [ref=f7e264] [cursor=pointer]:
+              - /url: /login
+          - listitem [ref=f7e265]:
+            - link "Create Account" [ref=f7e266] [cursor=pointer]:
+              - /url: /register
+      - navigation "Support links" [ref=f7e267]:
+        - heading "Support" [level=2] [ref=f7e268]
+        - list [ref=f7e269]:
+          - listitem [ref=f7e270]:
+            - link "Contact Us" [ref=f7e271] [cursor=pointer]:
+              - /url: mailto:support@freshcart.com
+          - listitem [ref=f7e272]:
+            - link "Help Center" [ref=f7e273] [cursor=pointer]:
+              - /url: /support
+          - listitem [ref=f7e274]:
+            - link "Shipping Info" [ref=f7e275] [cursor=pointer]:
+              - /url: /support/shipping
+          - listitem [ref=f7e276]:
+            - link "Returns & Refunds" [ref=f7e277] [cursor=pointer]:
+              - /url: /support/returns
+          - listitem [ref=f7e278]:
+            - link "Track Order" [ref=f7e279] [cursor=pointer]:
+              - /url: /allorders
+      - navigation "Legal links" [ref=f7e280]:
+        - heading "Legal" [level=2] [ref=f7e281]
+        - list [ref=f7e282]:
+          - listitem [ref=f7e283]:
+            - link "Privacy Policy" [ref=f7e284] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=f7e285]:
+            - link "Terms of Service" [ref=f7e286] [cursor=pointer]:
+              - /url: /terms-of-service
+          - listitem [ref=f7e287]:
+            - link "Cookie Policy" [ref=f7e288] [cursor=pointer]:
+              - /url: /cookie-policy
+    - generic [ref=f7e290]:
+      - paragraph [ref=f7e291]: © 2026 FreshCart. All rights reserved.
+      - list "Accepted payment methods" [ref=f7e292]:
+        - listitem [ref=f7e293]:
+          - generic [ref=f7e296]: Visa
+        - listitem [ref=f7e297]:
+          - generic [ref=f7e300]: Mastercard
+        - listitem [ref=f7e301]:
+          - generic [ref=f7e304]: PayPal
+  - generic [ref=f7e309] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f7e310]
+    - generic [ref=f7e314]:
+      - button "Open issues overlay" [ref=f7e315]:
+        - generic [ref=f7e316]:
+          - generic [aria-hidden] [ref=f7e317]: "0"
+          - generic [ref=f7e318]: "1"
+        - generic [ref=f7e319]: Insight
+      - button "Collapse issues badge" [ref=f7e320]
