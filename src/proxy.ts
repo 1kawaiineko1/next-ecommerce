@@ -10,7 +10,7 @@ export async function proxy(request: NextRequest) {
     return NextResponse.redirect(new URL(`${process.env.NEXTAUTH_URL}`));
   }
   if (!token && !isAuthPages) {
-    return NextResponse.redirect(new URL(`${process.env.NEXTAUTH_URL}login`));
+    return NextResponse.redirect(new URL(`${process.env.NEXTAUTH_URL}/login`));
   }
   return NextResponse.next();
 }
